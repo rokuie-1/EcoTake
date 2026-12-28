@@ -33,7 +33,7 @@ Open `index.html` through a local web server, or deploy the complete folder to G
 
 ## Live website
 
-https://gappleness.github.io/EcoTekk/
+https://rokuie.github.io/EcoTake/
 
 ---
 
