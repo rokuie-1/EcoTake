@@ -22,7 +22,7 @@ EcoTekk helps users troubleshoot electronic devices, find repair services, and l
 - Google Maps
 
 ## Website
-https://gappleness.github.io/EcoTekk/
+https://rokuie-1.github.io/EcoTake/
 
 ## Developers
 EcoTekk Development Team
